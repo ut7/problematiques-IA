@@ -1,0 +1,1 @@
+est-ce que c'est une révolution ou pas, est-ce que c'est la continuité de l'IA des années 2000 ou y a-t-il eu une rupture, un imprévisible

@@ -1,0 +1,1 @@
+Est-ce qu'on utilise l'IA Gen pour améliorer son travail ou éviter d'avoir à faire appel à d'autres personnes.
