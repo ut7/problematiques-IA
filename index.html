@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Problématiques de l’IA</title>
+  <link rel="stylesheet" href="survol.css">
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js" defer></script>
+  <script src="survol.js" defer></script>
+</head>
+<body>
+  <aside class="sommaire" aria-label="Sommaire">
+    <a class="ouvrage" href="index.html">Problématiques<br>de l’IA</a>
+    <!-- p class="legende">Carnet de réflexion</p-->
+    <nav id="chapitres" aria-label="Chapitres"></nav>
+  </aside>
+  <main id="lecture">
+    <article class="page" aria-labelledby="titre">
+      <header>
+        <!-- p class="legende" id="numero">Lecture</p -->
+        <h1 id="titre">Problématiques de l’IA</h1>
+        <div class="filet" aria-hidden="true"></div>
+      </header>
+      <div id="texte" aria-live="polite">Chargement du chapitre…</div>
+      <footer class="pagination" aria-label="Navigation entre chapitres">
+        <a id="precedent" rel="prev"></a>
+        <span id="position"></span>
+        <a id="suivant" rel="next"></a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
