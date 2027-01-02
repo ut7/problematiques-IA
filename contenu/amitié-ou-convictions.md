@@ -1,0 +1,1 @@
+Comment réagir face à un grand ami qui utilise manifestement l'IA pour nous faire plaisir, faire rire, exprimer son amour, alors qu'on trouve que tous ces tokens dépensés sont une abération écologique / social etc.

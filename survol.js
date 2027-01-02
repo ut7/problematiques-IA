@@ -10,6 +10,8 @@ const fichiers = [
   'quels-emplois.md',
   'renforcer-ou-soigner.md',
   'assumer-ou-se-dédouaner.md',
+  'amitié-ou-convictions.md',
+  'sparadraps-ou-solution-viable.md',
 ].sort((a, b) => a.localeCompare(b, 'fr'));
 const titreDuFichier = fichier => {
   const titre = fichier.replace(/\.md$/i, '').replace(/^\d+[\s._-]*/, '').replace(/-/g, ' ');
