@@ -10,13 +10,13 @@ Bien que la manière d'exprimer une tension soit déjà un parti pris, nous pens
 - qu'il est plus facile de s'entendre sur une problématique que sur sa résolution.
 
 Ainsi notre conviction est que ce corpus permette de naviguer plus sereinement dans les conversations sur ces sujets, en permettant par exemple 
-- d’avancer en formalisant les quitus sur les sujets (nous sommes d'accord que nous ne sommes pas d'accord),
+- d'avancer en formalisant les quitus sur les sujets (nous sommes d'accord que nous ne sommes pas d'accord),
 - de limiter le périmètre de la conversation en pouvant expliciter quand on change de problématique et de décider si on le souhaite ou pas,
 - de définir un point de départ commun et accessible quand on discute d'IA dans un nouveau contexte.
 
 Notre espoir est alors que ces conversations fassent émerger de nouvelles problématiques, exprimées sous forme de tension.
 
-**La pratique dans ce document est de lister les tensions connues sous la forme de sujet de dissertation de philosophie de terminal, avec juste l’introduction de la dissertation, mais sans les développements ni les conclusions.**
+**La pratique dans ce document est de lister les tensions connues sous la forme de sujet de dissertation de philosophie de terminal, avec juste l'introduction de la dissertation, mais sans les développements ni les conclusions.**
 
 L'objectif n'est pas de classer les problématiques entre elles, mais de faciliter la navigation entre elles.
 

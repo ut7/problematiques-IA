@@ -45,7 +45,7 @@ async function charger() {
   let index = fichiers.indexOf(fichier);
   if (index < 0) { index = 0; fichier = fichiers[0]; }
   const titre = titreDuFichier(fichier);
-  document.title = `${titre} — Problématiques de l’IA`;
+  document.title = `${titre} - Problématiques de l'IA`;
   document.querySelector('#titre').textContent = titre;
   const numero = document.querySelector('#numero');
   if (numero) numero.textContent = `Chapitre ${String(index + 1).padStart(2, '0')}`;
